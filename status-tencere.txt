@@ -1,0 +1,10 @@
+Tencere grubu sayfası kontrolü:
+- URL: /kategori/tencere
+- 34 ürün gösteriliyor (doğru!)
+- Ürün kartları düzgün grid düzeninde
+- Pagination çalışıyor (2 sayfa)
+- Ürün isimleri: ULTIMATE PRO 6 PARÇA TENCERE SET, ULTIMATE PRO DÖVME TENCERE 18X9 CM, vb.
+- Fiyatlar görünüyor
+- Stok kodları görünüyor
+- Placeholder görseller düzgün
+- Grup filtreleme ÇALIŞIYOR!

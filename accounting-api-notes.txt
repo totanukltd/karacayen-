@@ -1,0 +1,19 @@
+Muhasebe API Veri Yapısı
+========================
+
+Kategoriler (7 adet): CAM ÜRÜNLER, METAL ÜRÜNLER, AHŞAP ÜRÜNLER, PLASTİK ÜRÜNLER, PORSENLEN ÜRÜNLER, ELEKTRİKLİ ÜRÜNLER, TEKSTİL ÜRÜNLER
+Gruplar (40+ adet): BARDAK, TABAK, YEMEK TAKIMI, KASE, CEZVE, TEPSİ, TENCERE, TAVA, ÇATAL, BIÇAK, KAŞIK, SÜRAHİ, ÇAYDANLIK, TERMOS, vb.
+Markalar (4 adet): ACAR, GUMUSSUYU, KORKMAZ, LAV
+
+Ürün yapısı:
+- id, kod (stok kodu), ad, barkod, birim
+- kategori (string), marka (string)
+- satisFiyati, alisFiyati, kdvOrani
+- mevcutStok, resimUrl, aciklama
+
+Stok yapısı:
+- id, kod, ad, barkod, birim
+- mevcutStok, minStok
+- kategori, marka
+
+Toplam: 606 ürün
